@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-dotenv
+copilotkit==0.1.65
+langchain<0.4.0
+langchain-core<0.4.0
+langchain-ollama==0.3.10
+langchain-openai==0.2.3
+langchain-anthropic==0.2.3
+langgraph==1.0.1
+langgraph-sdk==0.2.10
+ag-ui-langgraph
